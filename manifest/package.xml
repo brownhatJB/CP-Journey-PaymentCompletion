@@ -6,6 +6,7 @@
 		<members>cpJourneyStageContainer</members>
 		<members>cpJourneysList</members>
 		<members>cpJourneysPage</members>
+		<members>cpPaymentCompletion</members>
 		<name>LightningComponentBundle</name>
 	</types>
 	<version>68.0</version>
